@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Env — NE JAMAIS commiter la clé API !
+.env
+.env.local
+.env.production
